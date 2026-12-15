@@ -1,0 +1,14 @@
+# Thème de l'application Streamlit (à placer dans un dossier nommé .streamlit)
+[theme]
+# Force le thème clair, même si l'appareil de l'utilisateur est en mode sombre
+base = "light"
+# Couleur des éléments actifs (curseurs, onglet sélectionné) : bleu royal
+primaryColor = "#1E63D6"
+# Couleur de fond de la page : bleu très clair
+backgroundColor = "#F4F8FF"
+# Couleur de fond des zones secondaires : blanc
+secondaryBackgroundColor = "#FFFFFF"
+# Couleur du texte : bleu nuit
+textColor = "#0B2545"
+# Police de caractères
+font = "sans serif"
